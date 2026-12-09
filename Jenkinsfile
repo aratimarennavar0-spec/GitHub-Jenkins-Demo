@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -11,19 +10,19 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'python -m pip install -r requirements.txt'
+                bat '"C:/Users/Asus/AppData/Local/Python/pythoncore-3.15-64/python.exe" -m pip install -r requirements.txt'
             }
         }
 
         stage('Build') {
             steps {
-                bat 'python -m compileall app.py'
+                bat '"C:/Users/Asus/AppData/Local/Python/pythoncore-3.15-64/python.exe" -m compileall app.py'
             }
         }
 
         stage('Test') {
             steps {
-                bat 'python -m pytest -v'
+                bat '"C:/Users/Asus/AppData/Local/Python/pythoncore-3.15-64/python.exe" -m pytest -v'
             }
         }
     }
