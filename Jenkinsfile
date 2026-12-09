@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -24,15 +25,6 @@ pipeline {
             steps {
                 bat 'python -m pytest -v'
             }
-        }
-    }
-
-    post {
-        success {
-            echo 'BUILD AND TEST SUCCESSFUL!'
-        }
-        failure {
-            echo 'BUILD OR TEST FAILED!'
         }
     }
 }
