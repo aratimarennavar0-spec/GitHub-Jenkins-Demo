@@ -26,4 +26,13 @@ pipeline {
             }
         }
     }
+
+    post {
+        success {
+            echo 'BUILD SUCCESSFUL!'
+        }
+        failure {
+            echo 'BUILD FAILED! Check Console Output.'
+        }
+    }
 }
